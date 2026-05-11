@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Prelim</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #F5EE27;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+</style>
+
+<script>
+function checkAnswer() {
+   let answer = document.getElementById("quiz").value.trim().toLowerCase();
+let result = document.getElementById("result");
+
+if (answer === "cesare beccaria") {
+    result.innerHTML = "✅ Correct!";
+} else {
+    result.innerHTML = "❌ Try again!";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📚 First Prelim</h1>
+</header>
+
+<nav>
+    <a href="#lessons">Lessons</a>
+    <a href="#activities">Activities</a>
+    <a href="#videos">Videos</a>
+</nav>
+
+<section id="lessons">
+    <h2>📖 Lessons</h2>
+
+    <div class="card">
+        <h3>Introduction to Criminology</h3>
+        <p>Criminology is the scientific study of crime, criminals, criminal behavior, and the criminal justice system. It examines why crimes happen, how society reacts to crime, and ways to prevent criminal activities. It also studies laws, punishment, rehabilitation, and the causes and effects of crime in society.</p>
+    </div>
+
+    <div class="card">
+        <h3>Historical Background of Criminology</h3>
+        <p>The historical background of criminology explains how the study of crime developed from ancient beliefs and practices into a scientific field. It includes early ideas about crime, the growth of criminological theories, and the history of punishment.</p>
+    </div>
+</section>
+
+<section id="activities">
+    <h2>📝 Activity (Quiz)</h2>
+
+    <div class="card">
+        <p>Known as the “Father of Classical Criminology.”</p>
+        <input type="text" id="quiz" placeholder="Your answer here">
+        <br><br>
+        <button onclick="checkAnswer()">Submit</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="videos">
+    <h2>🎥 Educational Videos</h2>
+
+    <div class="card">
+    <h3>Criminology 1</h3>
+
+    <iframe 
+        width="100%" 
+        height="250"
+        src="https://www.youtube.com/embed/PpLSvnppkFU"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Learning Hub | Free Education for Everyone</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seconds Prelim</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #F5EE27;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+</style>
+
+<script>
+function checkAnswer() {
+   let answer = document.getElementById("quiz").value.trim().toLowerCase();
+let result = document.getElementById("result");
+
+if (answer === "cesare lombroso") {
+    result.innerHTML = "✅ Correct!";
+} else {
+    result.innerHTML = "❌ Try again!";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Second Prelim</h1>
+</header>
+
+<nav>
+    <a href="#lessons">Lessons</a>
+    <a href="#activities">Activities</a>
+    <a href="#videos">Videos</a>
+</nav>
+
+<section id="lessons">
+    <h2>📖 Lessons</h2>
+
+    <div class="card">
+        <h3>Schools of Thought in Criminology</h3>
+        <p>Classical School - The Classical School believes that crime is a result of free will and rational choice. People commit crimes because they think it will benefit them. Punishment should be fair, certain, and equal to deter crime.</p>
+        <p>Positivist School - The Positivist School explains that crime is caused by biological, psychological, and social factors beyond a person’s control. It focuses on studying criminals scientifically to understand why they commit crimes.</p>
+        <p>Neo-Classical School - The Neo-Classical School is a modified version of the Classical School. It recognizes free will but also considers mental condition, age, and circumstances when determining responsibility and punishment.</p>
+
+    </div>
+
+    <div class="card">
+        <h3>Key Personalities in Criminology</h3>
+        <p>Cesare Beccaria: Father of Classical Criminology; introduced the idea that punishment should be fair, certain, and proportionate, and opposed torture and cruel punishment.</p>
+        <p>Cesare Lombroso: Father of Modern Criminology; developed the Born Criminal Theory, saying criminals have physical traits that may indicate criminal tendency.</p>
+        <p>Enrico Ferri: Expanded criminology by emphasizing that crime is caused by social, economic, and environmental factors, not just biology.</p>
+        <p>Raffaele Garofalo: Introduced the term “criminology” and focused on the idea of natural crime, acts that violate basic human moral rules.</p>
+
+    </div>
+
+     
+</section>
+
+<section id="activities">
+    <h2>📝 Activity (Quiz)</h2>
+
+    <div class="card">
+        <p>Father of Modern Criminology</p>
+        <input type="text" id="quiz" placeholder="Your answer here">
+        <br><br>
+        <button onclick="checkAnswer()">Submit</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="videos">
+    <h2>🎥 Educational Videos</h2>
+
+    <div class="card">
+    <h3>Criminology 1</h3>
+
+    <iframe 
+        width="100%" 
+        height="250"
+        src="https://www.youtube.com/embed/PpLSvnppkFU"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Learning Hub | Free Education for Everyone</p>
+</footer>
+
+</body>
+</html>
